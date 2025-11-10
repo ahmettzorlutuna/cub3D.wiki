@@ -1,4 +1,3 @@
-# _Sidebar.md
 ### 📘 Genel Bakış
 - [[Home | Giriş]]
 - [[Mimari Akış | Bir Frame Nasıl Oluşur]]
